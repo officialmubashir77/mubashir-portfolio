@@ -1,0 +1,13 @@
+@mixin focus-ring {
+  outline: 2px solid $color-primary;
+  outline-offset: 4px;
+}
+
+@mixin card-line {
+  border: 1px solid $color-border;
+  background: $color-white;
+}
+
+@mixin smooth-transform {
+  transition: transform $transition-base, opacity $transition-base, border-color $transition-fast, background-color $transition-fast;
+}

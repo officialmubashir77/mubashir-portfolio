@@ -1,0 +1,16 @@
+.contact-section { overflow: hidden; color: $color-white; background: $color-primary-dark; }
+.contact-section::before { content: ""; position: absolute; inset: -40% -10% auto auto; width: 520px; height: 520px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; box-shadow: 0 0 0 80px rgba(255,255,255,.025), 0 0 0 160px rgba(255,255,255,.018); }
+.contact-section .section-label { color: #a9e6f0; }
+.contact-title { max-width: 980px; margin: 22px 0 0; color: $color-white; font-size: clamp(50px,7vw,92px); line-height: .94; font-weight: 780; letter-spacing: -.06em; }
+.contact-intro { max-width: 650px; margin-top: 28px; color: rgba(255,255,255,.68); font-size: 18px; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.contact-section .primary-btn { color: $color-dark; background: $color-white; border-color: $color-white; }
+.contact-section .primary-btn::before { background: #b4edf5; }
+.contact-section .secondary-btn { color: $color-white; border-color: rgba(255,255,255,.55); }
+.contact-section .secondary-btn:hover { color: $color-dark; background: $color-white; }
+.contact-details { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1px; margin-top: 56px; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.15); }
+.contact-item { min-width: 0; padding: 26px; background: $color-primary-dark; }
+.contact-item-label { color: rgba(255,255,255,.46); font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.contact-item-value { display: block; margin-top: 8px; color: $color-white; font-size: 15px; font-weight: 650; overflow-wrap: anywhere; }
+@media (max-width: 767px) { .contact-details { grid-template-columns: 1fr; } .contact-title { letter-spacing: -.05em; } }
+@media (max-width: 575px) { .contact-actions { display: grid; } .contact-actions a { width: 100%; } .contact-title { font-size: clamp(44px,13vw,58px); } }

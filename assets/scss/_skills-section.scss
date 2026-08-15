@@ -1,0 +1,18 @@
+.skills-section { background: $color-dark; color: $color-white; overflow: hidden; }
+.skills-section .section-title { color: $color-white; }
+.skills-section .section-description { color: rgba(255,255,255,.58); }
+.skills-section .section-label { color: #6fd3e5; }
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1px; margin-top: 56px; background: $color-border-dark; border: 1px solid $color-border-dark; }
+.skill-group { min-height: 260px; padding: 34px; background: $color-dark; }
+.skill-group-title { display: flex; align-items: center; justify-content: space-between; gap: 18px; color: $color-white; font-size: 20px; font-weight: 760; letter-spacing: -.02em; }
+.skill-group-title span { color: rgba(255,255,255,.28); font-size: 12px; letter-spacing: .1em; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.skill-tag { padding: 8px 11px; color: rgba(255,255,255,.78); border: 1px solid rgba(255,255,255,.13); border-radius: 999px; font-size: 13px; transition: color $transition-fast, border-color $transition-fast, transform $transition-fast; }
+.skill-tag:hover { color: $color-white; border-color: rgba(111,211,229,.55); transform: translateY(-2px); }
+.skill-marquee { margin-top: 58px; overflow: hidden; border-top: 1px solid $color-border-dark; border-bottom: 1px solid $color-border-dark; }
+.skill-marquee-track { display: flex; gap: 36px; width: max-content; padding: 17px 0; animation: skillMarquee 28s linear infinite; }
+.skill-marquee-track span { color: rgba(255,255,255,.22); font-size: 34px; font-weight: 760; letter-spacing: -.03em; white-space: nowrap; }
+@keyframes skillMarquee { to { transform: translateX(-50%); } }
+@media (max-width: 991px) { .skills-grid { grid-template-columns: 1fr; } .skill-group { min-height: auto; } }
+@media (max-width: 575px) { .skill-group { padding: 26px 22px; } .skill-marquee-track span { font-size: 26px; } }
+@media (prefers-reduced-motion: reduce) { .skill-marquee-track { animation: none; } }

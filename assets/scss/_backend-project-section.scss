@@ -1,0 +1,181 @@
+.backend-project-section {
+    background: $color-white;
+}
+
+.backend-panel {
+    margin-top: 56px;
+    padding: 42px;
+    @include card-line;
+    border-radius: $radius-md;
+    box-shadow: $shadow-soft;
+}
+
+.backend-project-name {
+    margin: 16px 0 0;
+    color: $color-dark;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: -.055em;
+    font-weight: 780;
+}
+
+.backend-description {
+    max-width: 700px;
+    margin: 22px 0 0;
+    color: $color-muted;
+}
+
+.tech-stack-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 26px;
+}
+
+.tech-stack-list span {
+    padding: 7px 10px;
+    color: $color-primary-dark;
+    background: rgba(15, 111, 135, .07);
+    border: 1px solid rgba(15, 111, 135, .14);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.backend-points {
+    columns: 2;
+    column-gap: 36px;
+    margin: 34px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.backend-points li {
+    position: relative;
+    break-inside: avoid;
+    margin: 0 0 11px;
+    padding-left: 18px;
+    color: $color-muted;
+    font-size: 14px;
+}
+
+.backend-points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .72em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: $color-primary;
+}
+
+.backend-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.architecture-diagram {
+    position: relative;
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+    margin-left: auto;
+    padding: 28px;
+    background: $color-dark;
+    border-radius: $radius-md;
+    overflow: hidden;
+}
+
+.architecture-diagram::before {
+    content: "API FLOW";
+    position: absolute;
+    right: -10px;
+    top: 18px;
+    color: rgba(255, 255, 255, .04);
+    font-size: 56px;
+    font-weight: 850;
+    letter-spacing: -.05em;
+}
+
+.arch-node {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    color: rgba(255, 255, 255, .82);
+    border: 1px solid rgba(255, 255, 255, .11);
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.arch-node .node-index {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: #8fe4f2;
+    background: rgba(111, 211, 229, .08);
+    border: 1px solid rgba(111, 211, 229, .18);
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+.arch-arrow {
+    position: relative;
+    z-index: 1;
+    width: 1px;
+    height: 12px;
+    margin: 0 auto;
+    background: rgba(111, 211, 229, .48);
+}
+
+.arch-arrow::after {
+    content: "";
+    position: absolute;
+    left: -3px;
+    bottom: 0;
+    width: 7px;
+    height: 7px;
+    border-right: 1px solid rgba(111, 211, 229, .7);
+    border-bottom: 1px solid rgba(111, 211, 229, .7);
+    transform: rotate(45deg);
+}
+
+@media (max-width: 991px) {
+    .architecture-diagram {
+        max-width: none;
+        margin-top: 34px;
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .backend-panel {
+        padding: 30px;
+    }
+
+    .backend-points {
+        columns: 1;
+    }
+}
+
+@media (max-width: 575px) {
+    .backend-panel {
+        padding: 24px 20px;
+    }
+
+    .backend-actions {
+        display: grid;
+    }
+
+    .architecture-diagram {
+        padding: 20px;
+    }
+}

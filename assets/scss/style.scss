@@ -1,0 +1,22 @@
+// Plugins
+@import "plugins/bootstrap.min";
+@import "plugins/owl.carousel";
+@import "plugins/owl.theme.default";
+
+// Base
+@import "base/variables";
+@import "base/mixins";
+@import "base/fonts";
+@import "base/default";
+@import "base/header";
+@import "base/footer";
+
+// Sections
+@import "hero-section";
+@import "about-section";
+@import "experience-section";
+@import "skills-section";
+@import "backend-project-section";
+@import "projects-section";
+@import "education-section";
+@import "contact-section";

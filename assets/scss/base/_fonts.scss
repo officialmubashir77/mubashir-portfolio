@@ -1,0 +1,4 @@
+/* Font files are intentionally not bundled. The stack prefers Inter when available and falls back to modern system fonts. */
+:root {
+  --font-sans: Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+}

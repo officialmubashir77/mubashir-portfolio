@@ -1,0 +1,12 @@
+.about-section { background: $color-white; }
+.about-index { color: rgba(17,24,32,.08); font-size: clamp(110px, 16vw, 220px); line-height: .8; letter-spacing: -.08em; font-weight: 850; user-select: none; }
+.about-copy { max-width: 760px; }
+.about-copy p { margin: 24px 0 0; color: $color-muted; font-size: 18px; }
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 42px; border-top: 1px solid $color-border; border-bottom: 1px solid $color-border; }
+.stat-item { padding: 22px 18px 22px 0; }
+.stat-item + .stat-item { padding-left: 22px; border-left: 1px solid $color-border; }
+.stat-value { color: $color-dark; font-size: 28px; line-height: 1; font-weight: 780; letter-spacing: -.04em; }
+.stat-label { margin-top: 8px; color: $color-muted; font-size: 12px; line-height: 1.4; text-transform: uppercase; letter-spacing: .08em; }
+@media (max-width: 991px) { .about-index { margin-bottom: 30px; font-size: 120px; } }
+@media (max-width: 767px) { .about-copy p { font-size: 17px; } .stat-grid { grid-template-columns: 1fr; } .stat-item + .stat-item { padding-left: 0; border-left: 0; border-top: 1px solid $color-border; } }
+@media (max-width: 575px) { .about-index { font-size: 94px; } }
